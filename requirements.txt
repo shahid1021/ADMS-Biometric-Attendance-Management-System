@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0,<3.0
+psycopg2-binary
+python-dotenv
+pyzk
+django>=5.2,<6.0
+djangorestframework>=3.16,<4.0
